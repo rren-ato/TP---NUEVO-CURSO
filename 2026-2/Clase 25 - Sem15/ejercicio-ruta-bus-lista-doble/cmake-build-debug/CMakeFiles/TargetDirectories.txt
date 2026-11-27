@@ -1,0 +1,3 @@
+/Users/erichuiza/Documents/pucp/tecnicas de programacion/ejercicios/listas-ligadas/cuarta clase/ejercicio-ruta-bus-lista-doble/cmake-build-debug/CMakeFiles/ruta-bus-lista-doble.dir
+/Users/erichuiza/Documents/pucp/tecnicas de programacion/ejercicios/listas-ligadas/cuarta clase/ejercicio-ruta-bus-lista-doble/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/erichuiza/Documents/pucp/tecnicas de programacion/ejercicios/listas-ligadas/cuarta clase/ejercicio-ruta-bus-lista-doble/cmake-build-debug/CMakeFiles/rebuild_cache.dir
