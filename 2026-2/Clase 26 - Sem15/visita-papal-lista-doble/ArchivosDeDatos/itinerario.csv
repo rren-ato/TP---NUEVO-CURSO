@@ -1,0 +1,27 @@
+A01,1,Ceremonia de bienvenida,0,40,F
+A02,1,Encuentro con autoridades,40,45,F
+I07,1,Reunion con los agustinos,10,100,I
+A03,1,Saludo a los fieles,10,35,O
+A04,2,Misa central,30,165,F
+I01,2,Visita a ninos hospitalizados,20,150,I
+A05,2,Almuerzo con obispos,45,90,F
+A06,2,Encuentro con jovenes,60,90,O
+A07,2,Visita a comedor popular,50,40,O
+A08,3,Misa en Lambayeque,30,165,F
+I02,3,Saludo a los enfermos,10,60,I
+I03,3,Visita a su antigua parroquia,20,120,I
+A09,3,Visita a la Catedral,40,45,O
+A10,3,Encuentro con sacerdotes,15,60,O
+A11,3,Almuerzo en el Obispado,15,90,F
+A12,3,Serenata al Papa,10,70,O
+A13,4,Encuentro con comunidades,20,45,O
+I04,4,Visita a una escuela rural,30,160,I
+A14,4,Misa con las rondas,15,120,F
+A15,4,Bendicion de la provincia,15,35,F
+A16,5,Encuentro con la Amazonia,30,90,O
+I05,5,Bendicion de embarcaciones,20,90,I
+A17,5,Misa en Pucallpa,30,130,F
+A18,5,Visita al albergue,40,40,O
+A19,6,Misa en Cusco,40,150,F
+A20,6,Encuentro con pueblos andinos,30,60,O
+A21,6,Ceremonia de despedida,40,30,F

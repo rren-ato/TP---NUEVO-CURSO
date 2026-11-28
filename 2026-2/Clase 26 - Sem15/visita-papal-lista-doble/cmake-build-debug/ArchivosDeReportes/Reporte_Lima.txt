@@ -1,0 +1,16 @@
+VISITA DEL PAPA LEON XIV AL PERU - ITINERARIO EN Lima
+
+DIA 1  Inicio: 16:00  Limite: 20:30  Fin: 19:55
+A01  Ceremonia de bienvenida        16:00 16:40  F
+A02  Encuentro con autoridades      17:20 18:05  F
+I07  Reunion con los agustinos      18:15 19:55  I
+
+DIA 2  Inicio: 08:00  Limite: 19:45  Fin: 18:50
+A04  Misa central                   08:30 11:15  F
+I01  Visita a ninos hospitalizados  11:35 14:05  I
+A05  Almuerzo con obispos           14:50 16:20  F
+A06  Encuentro con jovenes          17:20 18:50  O
+
+Jornadas en la ciudad:       2
+Actos en la ciudad:          7
+Jornadas dentro del limite:  2 de 2
